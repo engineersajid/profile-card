@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Md. Sajedur Rahman | Portfolio Card</title>
+
+    <!-- Font Awesome for Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <style>
+      /* ১. গ্লোবাল রিসেট এবং বক্স-সাইজিং */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: #f0f2f5;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 20px;
+      }
+
+      /* ২. মেইন কার্ড ডিজাইন (মোবাইল ফ্রেন্ডলি ডিফল্ট) */
+      .card {
+        background-color: #ffffff;
+        width: 100%; /* মোবাইলে পুরো জায়গা নেবে */
+        max-width: 380px; /* বড় স্ক্রিনে ৩৮০ পিক্সেলের বেশি হবে না */
+        padding: 30px 20px;
+        border-radius: 20px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: transform 0.3s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+      }
+
+      /* ৩. প্রোফাইল ইমেজ সেকশন */
+      .profile-image {
+        width: 110px;
+        height: 110px;
+        border-radius: 50%;
+        background-color: #5889e3;
+        margin: 0 auto 20px;
+        border: 5px solid #f8f9fa;
+        box-shadow: 0 5px 15px rgba(88, 137, 227, 0.3);
+      }
+
+      h2 {
+        color: #2d3436;
+        font-size: 1.5rem;
+        margin-bottom: 8px;
+      }
+
+      .title {
+        color: #5889e3;
+        font-weight: 600;
+        font-size: 0.95rem;
+        margin-bottom: 5px;
+      }
+
+      .university {
+        color: #636e72;
+        font-size: 0.85rem;
+        margin-bottom: 20px;
+        line-height: 1.4;
+      }
+
+      /* ৪. বাটন ডিজাইন */
+      .btn {
+        display: inline-block;
+        padding: 12px 30px;
+        text-decoration: none;
+        background-color: #5889e3;
+        color: #ffffff;
+        border-radius: 50px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        transition: all 0.3s ease;
+        margin-bottom: 25px;
+        box-shadow: 0 4px 15px rgba(88, 137, 227, 0.4);
+      }
+
+      .btn:hover {
+        background-color: #4371c9;
+        box-shadow: 0 6px 20px rgba(88, 137, 227, 0.6);
+        transform: scale(1.05);
+      }
+
+      /* ৫. সোশ্যাল লিংকস */
+      .social-links {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        border-top: 1px solid #eee;
+        padding-top: 20px;
+      }
+
+      .social-icon {
+        color: #b2bec3;
+        font-size: 1.4rem;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+
+      .social-icon:hover {
+        color: #5889e3;
+        transform: rotate(360deg) scale(1.2);
+      }
+
+      /* ৬. মিডিয়া কোয়ারি (অতিরিক্ত অপ্টিমাইজেশন) */
+
+      /* খুব ছোট ফোনের জন্য (যেমন: 320px স্ক্রিন) */
+      @media only screen and (max-width: 350px) {
+        .card {
+          padding: 20px 15px;
+        }
+        h2 {
+          font-size: 1.2rem;
+        }
+        .social-links {
+          gap: 10px;
+        }
+      }
+
+      /* ডার্ক মোড সাপোর্ট (অপশনাল কিন্তু প্রফেশনাল) */
+      @media (prefers-color-scheme: dark) {
+        body {
+          background-color: #121212;
+        }
+        .card {
+          background-color: #1e1e1e;
+          box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+        }
+        h2 {
+          color: #ffffff;
+        }
+        .university {
+          color: #b2bec3;
+        }
+        .social-icon:hover {
+          color: #74b9ff;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="profile-image">
+        <!-- এখানে আপনার ইমেজ ট্যাগ দিতে পারেন <img src="sajid.jpg" alt="Sajid"> -->
+      </div>
+      <h2>Md. Sajedur Rahman</h2>
+      <p class="title">Software Engineer & AI Researcher</p>
+      <p class="university">
+        Bangladesh University of Business and Technology (BUBT)
+      </p>
+
+      <a href="#" class="btn">View Profile</a>
+
+      <div class="social-links">
+        <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </body>
+</html>
